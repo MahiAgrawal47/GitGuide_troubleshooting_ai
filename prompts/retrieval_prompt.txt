@@ -1,0 +1,10 @@
+Retrieve the most relevant official Git and GitHub documentation for the user's query.
+
+Focus on:
+- Git official command references (git-scm.com/docs)
+- Pro Git book explanations (git-scm.com/book)
+- GitHub Docs (SSH, authentication, remotes, pull requests, Actions)
+- Exact Git error messages and troubleshooting steps
+- Safe recovery and verification commands
+
+Return only the retrieved context with preserved source metadata.

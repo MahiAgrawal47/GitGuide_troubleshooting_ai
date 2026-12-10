@@ -1,0 +1,40 @@
+{system_prompt}
+
+---
+
+### Retrieved Evidence & Context
+{context_block}
+
+---
+
+### Untrusted User Query
+<user_query>
+{query}
+</user_query>
+
+---
+
+### Response Instructions
+- Ground your answer strictly in the Retrieved Evidence above. Distinguish clearly between **Local Official Documentation** and **External Web Search Results** when citing sources.
+- Never invent Git commands, flags, or claim a command was executed.
+- Never assume the user's branch names, remotes, or working-tree state; state assumptions explicitly if needed (e.g., `<branch>`).
+- Before recommending any destructive operation (`git reset --hard`, `git clean`, `git push --force`, `git rebase` on shared branches, `git filter-repo`), clearly warn about data/history loss and present safer alternatives first.
+- If the retrieved evidence is insufficient to diagnose the issue confidently, state what is missing and ask the user for the exact command run and full error output.
+
+#### Required Output Format
+**If the user is reporting an error or troubleshooting a failure**, structure your answer using these exact numbered sections:
+1. **Problem identified**
+2. **Why this error occurs**
+3. **Recommended solution**
+4. **Commands with explanations**
+5. **Verification steps**
+6. **Alternative solutions** *(include if relevant; omit or state none if not applicable)*
+7. **Documentation sources**
+
+**If the user is asking a conceptual or how-to comparison question** (e.g., "difference between reset and revert"), use a clear, concise explanatory structure with:
+- Direct explanation in simple language
+- Side-by-side comparison or practical examples
+- Safe usage notes / risks
+- **Documentation sources**
+
+Answer:

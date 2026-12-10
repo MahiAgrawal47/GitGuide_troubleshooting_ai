@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Generated vector store index
+faiss_index/
+
+# User uploads / temp files
+uploads/
+
+# Raw downloaded HTML archive (rebuildable via scripts/collect_knowledge_base.py)
+knowledge_base/sources/raw/
+
+# Logs & archives
+*.log
+*.zip
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
